@@ -1,5 +1,5 @@
 def mudassir_calculator():
-    print("Mudassir's Smart Calculator")
+    print("Mudassir's Calculator")
 
     a = input("Enter first number: ")
     if a.isdigit() or (a.replace('.', '', 1).isdigit()):
@@ -30,8 +30,8 @@ def mudassir_calculator():
         if b != 0:
             print("Result:", a / b)
         else:
-            print("Error: Division by '0' not allowed!")
+            print("Error: Division by '0' not allowed! ")
     else:
-        print("Error: Invalid operation!")
+        print("Error: Invalid operation! ")
 
 mudassir_calculator()
